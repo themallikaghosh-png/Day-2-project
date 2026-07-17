@@ -1,0 +1,33 @@
+n=int(input("Enter number of customer name:"))
+for i in range(n):
+  print("\n customer",i+1)
+  user_name=input("Enter your name:")
+  unit=int(input("Enter Your units:"))
+  bill=0
+  discount=0
+  if unit<=100:
+   bill=unit*1.5
+  elif unit<=200:
+   bill=(100*1.5)+(unit-100)*2.5
+  elif unit<=300:
+   bill=(100*1.5)+(100*2.5)+(unit-200)*4
+  else:
+   bill=(100*1.5)+(100*2.5)+(100*4)+(unit-300)*6
+   bill+=50
+   print("Your bill is ",bill)
+   if bill<=1000:
+    discount= bill*0.05
+   elif bill<=5000:
+      discount=(1000*0.05)+(bill-1000)*0.08
+   else:
+     discount=(1000*0.05)+(4000*0.08)+(bill-5000)*0.10
+     bill=bill-discount
+     print("Total bill" ,bill)
+
+
+ 
+
+
+
+    
+
